@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EFE7D6"/><stop offset="1" stop-color="#A9B892"/>
+    </linearGradient>
+    <pattern id="p" width="56" height="96" patternUnits="userSpaceOnUse">
+      <path d="M28 1 54 16v30L28 61 2 46V16L28 1Z" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <rect width="1200" height="800" fill="url(#p)"/>
+  <g transform="translate(600 350)" fill="none" stroke="#4A4234" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round">
+    <ellipse cx="0" cy="0" rx="70" ry="46" fill="#F0C24A" fill-opacity="0.6"/>
+    <ellipse cx="-30" cy="-26" rx="34" ry="20" transform="rotate(-24 -30 -26)" fill="#ffffff" fill-opacity="0.4"/>
+    <ellipse cx="8" cy="-30" rx="30" ry="18" transform="rotate(-8 8 -30)" fill="#ffffff" fill-opacity="0.4"/>
+    <path d="M-18 -20C-24 -8 -24 20 -18 40"/><path d="M2 -22C-4 -8 -4 26 2 44"/><path d="M22 -20C26 -8 22 22 16 40"/>
+    <circle cx="-64" cy="0" r="16" fill="#4A4234"/>
+  </g>
+  <text x="600" y="470" font-family="Georgia, serif" font-size="46" fill="#4A4234" text-anchor="middle" opacity="0.85">Rincón para fotos</text>
+  <text x="600" y="520" font-family="Georgia, serif" font-size="26" fill="#4A4234" text-anchor="middle" opacity="0.55">Reemplaza esta imagen por una foto real</text>
+</svg>

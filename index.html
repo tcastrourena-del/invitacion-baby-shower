@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baby Shower · Bebé Gómez Castro</title>
+  <meta name="description" content="Un pequeño milagro está por llegar. Acompáñanos en el Baby Shower del Bebé Gómez Castro." />
+
+  <!-- Vista previa al compartir por WhatsApp -->
+  <meta property="og:title" content="Baby Shower · Bebé Gómez Castro" />
+  <meta property="og:description" content="Un pequeño milagro está por llegar. Queremos compartir contigo este momento tan especial." />
+  <meta property="og:type" content="website" />
+
+  <!-- Tipografías de Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Jost:wght@300;400;500&family=Parisienne&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ================= ENCABEZADO / PORTADA ================= -->
+  <header class="hero" id="inicio">
+    <div class="hero__panal" data-parallax="0.15" aria-hidden="true"></div>
+
+    <div class="hero__abejas" aria-hidden="true">
+      <img src="assets/abeja.svg" class="abeja abeja--1" alt="" />
+      <img src="assets/abeja.svg" class="abeja abeja--2" alt="" />
+      <svg class="ruta-vuelo" viewBox="0 0 300 120" aria-hidden="true">
+        <path d="M10 90 C 70 20, 140 120, 210 50 S 300 40, 295 20" />
+      </svg>
+    </div>
+
+    <div class="hero__contenido">
+      <p class="hero__eyebrow">Con mucho cariño te invitamos a un</p>
+      <p class="hero__titulo">Baby&nbsp;Shower</p>
+      <img src="assets/ramita.svg" class="hero__ramita" alt="" aria-hidden="true" />
+      <h1 class="hero__bebe" id="bebe-nombre">Bebé Gómez Castro</h1>
+      <p class="hero__frase" id="frase-encabezado"></p>
+      <a href="#confirmacion" class="hero__scroll">Confirmar asistencia ↓</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= INVITADO PERSONALIZADO ================= -->
+    <section class="seccion invitado revelar" id="invitado">
+      <span class="eyebrow">Especialmente para ti</span>
+      <p class="invitado__intro">Estás cordialmente invitado(a):</p>
+      <p class="invitado__nombre" id="invitado-nombre">Invitado especial</p>
+
+      <p class="invitado__cupos-titulo">Reservamos un lugar para</p>
+      <div class="cupos">
+        <div class="cupo">
+          <span class="cupo__num" id="permitidos-adultos">2</span>
+          <span class="cupo__label">Adultos</span>
+        </div>
+        <div class="cupo cupo--sep" aria-hidden="true"></div>
+        <div class="cupo">
+          <span class="cupo__num" id="permitidos-ninos">1</span>
+          <span class="cupo__label">Niños</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CUENTA REGRESIVA ================= -->
+    <section class="seccion cuenta revelar" id="cuenta">
+      <span class="eyebrow">Faltan</span>
+      <div class="cuenta__panal">
+        <div class="hex"><span class="hex__num" id="cd-dias">00</span><span class="hex__label">Días</span></div>
+        <div class="hex"><span class="hex__num" id="cd-horas">00</span><span class="hex__label">Horas</span></div>
+        <div class="hex"><span class="hex__num" id="cd-min">00</span><span class="hex__label">Minutos</span></div>
+        <div class="hex"><span class="hex__num" id="cd-seg">00</span><span class="hex__label">Segundos</span></div>
+      </div>
+      <p class="cuenta__mensaje" id="cd-mensaje">para conocer a nuestro pequeño milagro</p>
+    </section>
+
+    <!-- ================= DATOS DEL EVENTO ================= -->
+    <section class="seccion evento revelar" id="evento">
+      <span class="eyebrow">Los detalles</span>
+      <h2 class="titulo-seccion">Acompáñanos</h2>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="tarjeta__icono">📅</div>
+          <h3 class="tarjeta__titulo">Fecha</h3>
+          <p class="tarjeta__dato" id="evento-fecha">Domingo 13 de septiembre</p>
+        </article>
+
+        <article class="tarjeta">
+          <div class="tarjeta__icono">🕚</div>
+          <h3 class="tarjeta__titulo">Hora de inicio</h3>
+          <p class="tarjeta__dato" id="evento-hora">11:00 a. m.</p>
+        </article>
+
+        <article class="tarjeta">
+          <div class="tarjeta__icono">📍</div>
+          <h3 class="tarjeta__titulo">Lugar</h3>
+          <p class="tarjeta__dato" id="evento-lugar">El Kiosko Villa de Paz</p>
+          <p class="tarjeta__sub" id="evento-direccion">San Blas, Cartago</p>
+          <a class="btn btn--linea" id="btn-waze" href="#" target="_blank" rel="noopener">Cómo llegar</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= GALERÍA ================= -->
+    <section class="seccion galeria revelar" id="galeria">
+      <span class="eyebrow">El lugar</span>
+      <h2 class="titulo-seccion">Un rincón encantador</h2>
+
+      <div class="galeria__marco">
+        <button class="galeria__flecha galeria__flecha--izq" id="galeria-prev" aria-label="Foto anterior">‹</button>
+        <div class="galeria__ventana">
+          <div class="galeria__track" id="galeria-track"><!-- fotos generadas por script.js --></div>
+        </div>
+        <button class="galeria__flecha galeria__flecha--der" id="galeria-next" aria-label="Foto siguiente">›</button>
+      </div>
+      <div class="galeria__dots" id="galeria-dots"></div>
+    </section>
+
+    <!-- ================= INFORMACIÓN IMPORTANTE ================= -->
+    <section class="seccion cuota revelar" id="cuota">
+      <div class="cuota__caja">
+        <div class="cuota__icono" aria-hidden="true">🍯</div>
+        <span class="eyebrow">Información importante</span>
+        <h2 class="titulo-seccion">Cuota de recuperación</h2>
+        <div class="cuota__filas">
+          <div class="cuota__fila">
+            <span class="cuota__quien">Adultos</span>
+            <span class="cuota__punteado" aria-hidden="true"></span>
+            <span class="cuota__monto" id="cuota-adultos">₡10 000</span>
+          </div>
+          <div class="cuota__fila">
+            <span class="cuota__quien"><span id="cuota-ninos-nota">Niños menores de 5 años</span></span>
+            <span class="cuota__punteado" aria-hidden="true"></span>
+            <span class="cuota__monto" id="cuota-ninos">₡5 000</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONFIRMACIÓN ================= -->
+    <section class="seccion confirmacion revelar" id="confirmacion">
+      <span class="eyebrow">Tu asistencia</span>
+      <h2 class="titulo-seccion">Confírmanos</h2>
+
+      <div class="confirma__aviso">
+        <p>Por favor confirma tu asistencia y realiza el pago de la cuota
+           a más tardar el <strong id="fecha-limite">30 de agosto</strong>.</p>
+        <p class="confirma__contacto">📱 <a id="telefono-link" href="#"><span id="telefono">8849-7537</span></a></p>
+        <button class="btn btn--wa" id="btn-wa-rapido">Confirmar por WhatsApp</button>
+      </div>
+
+      <div class="confirma__o"><span>o llena el formulario</span></div>
+
+      <form class="formulario" id="form-confirmacion" novalidate>
+        <div class="form__asistencia">
+          <label class="radio">
+            <input type="radio" name="asistencia" value="si" checked />
+            <span>Confirmaré mi asistencia</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="asistencia" value="no" />
+            <span>No podré asistir</span>
+          </label>
+        </div>
+
+        <label class="campo">
+          <span class="campo__label">Nombre del invitado</span>
+          <input type="text" id="f-nombre" placeholder="Tu nombre" required />
+        </label>
+
+        <div id="campos-asistencia">
+          <div class="form__dos">
+            <label class="campo">
+              <span class="campo__label">Adultos que asistirán</span>
+              <input type="number" id="f-adultos" min="0" value="0" />
+            </label>
+            <label class="campo">
+              <span class="campo__label">Niños que asistirán</span>
+              <input type="number" id="f-ninos" min="0" value="0" />
+            </label>
+          </div>
+
+          <label class="campo">
+            <span class="campo__label">Nombres completos de quienes asistirán</span>
+            <textarea id="f-nombres" rows="2" placeholder="Nombre y apellidos de cada persona"></textarea>
+          </label>
+        </div>
+
+        <label class="campo">
+          <span class="campo__label">Observaciones</span>
+          <textarea id="f-obs" rows="2" placeholder="Alergias, mensajes, etc. (opcional)"></textarea>
+        </label>
+
+        <button type="submit" class="btn btn--principal">Enviar confirmación</button>
+        <p class="form__nota">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+        <p class="form__gracias" id="form-gracias">¡Gracias! Te esperamos con mucho cariño 🐝</p>
+      </form>
+    </section>
+
+    <!-- ================= LISTAS DE REGALOS ================= -->
+    <section class="seccion regalos revelar" id="regalos">
+      <span class="eyebrow">Si deseas obsequiar</span>
+      <h2 class="titulo-seccion">Listas de regalos</h2>
+
+      <div class="regalos__cards">
+        <article class="regalo">
+          <h3 class="regalo__marca">Bebé Mundo</h3>
+          <p class="regalo__linea">Lista N.º <strong id="bm-numero">966681</strong></p>
+          <p class="regalo__linea regalo__linea--suave">A nombre de</p>
+          <p class="regalo__nombre" id="bm-nombre">Tania Castro &amp; Jonathan Gómez</p>
+          <a class="btn btn--linea" id="btn-bebemundo" href="#" target="_blank" rel="noopener">Ver información</a>
+        </article>
+
+        <article class="regalo">
+          <h3 class="regalo__marca">Amazon</h3>
+          <p class="regalo__linea regalo__linea--suave">Lista de bebé</p>
+          <p class="regalo__nombre" id="amazon-titulo">Lista de regalos de bebé de Tania Castro</p>
+          <a class="btn btn--linea" id="btn-amazon" href="#" target="_blank" rel="noopener">Ver lista en Amazon</a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= PIE ================= -->
+  <footer class="pie">
+    <img src="assets/abeja.svg" class="pie__abeja" alt="" aria-hidden="true" />
+    <p class="pie__frase">Un pequeño milagro está por llegar</p>
+    <p class="pie__nombres" id="pie-nombres">Tania &amp; Jonathan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
